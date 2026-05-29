@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Bernardes | Portfólio Profissional</title>
+    
+    <meta name="description" content="Portfólio profissional de Pedro Bernardes. Transição estruturada para Tecnologia, unindo sólida experiência em SAP/ERP e processos industriais ao desenvolvimento web e automação industrial.">
+    <meta name="author" content="Pedro Bernardes">
+    <meta name="keywords" content="Pedro Bernardes, Portfólio, TI, Desenvolvimento Web, Automação Industrial, SAP, ERP, Processos Industriais, Suporte, Melhoria Contínua">
+    
+    <!-- Open Graph (Compartilhamento) -->
+    <meta property="og:title" content="Pedro Bernardes | Portfólio Profissional">
+    <meta property="og:description" content="Profissional em transição para tecnologia, com base em SAP/ERP, processos industriais, suporte e desenvolvimento web.">
+    <meta property="og:type" content="website">
+    <!-- <meta property="og:url" content="https://seudominio.com.br"> -->
+    <!-- <meta property="og:image" content="https://seusite.com.br/assets/og-image.jpg"> -->
+
+    <!-- Favicon Placeholder -->
+    <!-- <link rel="icon" href="assets/favicon.ico" type="image/x-icon"> -->
+
+    <!-- Google Fonts: Inter (Corpo) e Roboto Mono (Detalhes Técnicos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Estilo Futuro -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Script Futuro -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Skip Link para Acessibilidade -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Cabecalho -->
+    <header class="header sticky top-0 z-40 bg-[#0f1115]/90 backdrop-blur-md border-b border-[#334155]" id="header">
+        <div class="header-container container py-4 flex flex-col md:flex-row md:items-center justify-between">
+            <div class="flex items-center justify-between w-full md:w-auto">
+                <div class="flex flex-col items-start">
+                    <h1 class="logo text-xl md:text-2xl font-bold tracking-tight text-[#e2e8f0]">Pedro Bernardes</h1>
+                    <p class="tagline text-xs md:text-sm text-[#94a3b8] mt-1 mono-detail uppercase tracking-wider">TI, Automação Industrial e Processos</p>
+                </div>
+                <!-- Botão Menu Mobile -->
+                <button type="button" id="mobile-menu-btn" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-[#94a3b8] hover:text-[#e2e8f0] hover:bg-[#1e2128] focus:outline-none focus:ring-1 focus:ring-[#0ea5e9] transition-colors" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu de navegação">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <nav id="mobile-menu" class="nav w-full md:w-auto hidden md:block mt-4 md:mt-0" aria-label="Navegação Principal">
+                <ul class="nav-list flex flex-col md:flex-row items-center justify-center md:justify-end gap-y-4 gap-x-6 text-sm font-medium border-t border-[#334155]/50 md:border-none pt-4 md:pt-0">
+                    <li><a href="#sobre" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Sobre</a></li>
+                    <li><a href="#experiencia" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Experiência</a></li>
+                    <li><a href="#competencias" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Competências</a></li>
+                    <li><a href="#projetos" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Projetos</a></li>
+                    <li><a href="#formacao" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Formação</a></li>
+                    <li><a href="#contato" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteudo Principal -->
+    <main id="main-content">
+
+        <!-- Secao Hero -->
+        <section id="hero" class="section hero-section relative flex items-center justify-center min-h-[80vh] industrial-grid-bg">
+            <div class="container relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto">
+                <h2 class="hero-title text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#e2e8f0] mb-6 text-balance glow-accent">
+                    Conectando Operação e Tecnologia
+                </h2>
+                <p class="hero-subtitle text-lg md:text-xl text-[#94a3b8] mb-10 max-w-2xl text-balance">
+                    Traduzindo desafios industriais e corporativos em soluções sistêmicas organizadas e eficientes.
+                </p>
+                <div class="hero-actions flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                    <a href="#projetos" class="btn btn-primary w-full sm:w-auto">Ver Projetos</a>
+                    <a href="#contato" class="btn btn-secondary w-full sm:w-auto">Entrar em Contato</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secao Sobre -->
+        <section id="sobre" class="section bg-[#16181d]/30">
+            <div class="container max-w-4xl mx-auto">
+                <h2 class="section-title">Sobre Mim</h2>
+                <div class="about-content space-y-6 text-[#94a3b8] text-base md:text-lg leading-relaxed text-balance">
+                    <p>
+                        Sou um profissional em transição estruturada para a área de Tecnologia. Trago comigo uma sólida base no ambiente industrial e operacional, com vivência prática em faturamento, estoque, logística e rotinas fiscais.
+                    </p>
+                    <p>
+                        Tenho experiência real na interface entre operação e TI: atuando com SAP/ERP, prestando suporte a usuários, participando da implantação de sistemas e focando sempre na rastreabilidade e na melhoria contínua dos processos. Hoje, aplico essa visão de negócio e resolução de problemas no Desenvolvimento Web e na Automação Industrial.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secao Experiencia -->
+        <section id="experiencia" class="section relative">
+            <div class="container max-w-5xl mx-auto">
+                <h2 class="section-title">Experiência Profissional</h2>
+                <div class="experience-list flex flex-col gap-6 md:gap-8">
+                    
+                    <article class="experience-card industrial-card">
+                        <header class="card-header flex flex-col md:flex-row md:items-center justify-between mb-4 pb-4 border-b border-[#334155]/50 gap-2">
+                            <h3 class="role-title text-xl font-bold text-[#e2e8f0]">Suporte e Processos Operacionais</h3>
+                            <span class="period mono-detail text-sm text-[#0ea5e9] bg-[#0ea5e9]/10 px-3 py-1 rounded-sm border border-[#0ea5e9]/20 tracking-wider">Setor de Petróleo e Gás / GLP</span>
+                        </header>
+                        <div class="card-body">
+                            <p class="text-[#94a3b8] leading-relaxed">
+                                Atuação direta com rotinas de faturamento, controle de estoque, logística e documentação técnica. Vivência na operação diária de sistemas ERP (SAP), prestando suporte aos usuários, identificando gargalos operacionais e colaborando na implantação e adaptação de soluções sistêmicas para garantir rastreabilidade e melhoria contínua.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Secao Competencias -->
+        <section id="competencias" class="section relative bg-[#0f1115]">
+            <div class="container max-w-5xl mx-auto">
+                <h2 class="section-title mb-10">Competências Técnicas</h2>
+                
+                <div class="skills-grid grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                    <div class="skill-group industrial-card flex flex-col h-full">
+                        <h3 class="group-title text-lg font-bold text-[#e2e8f0] mb-6 pb-2 border-b border-[#334155]/50 flex items-center gap-2">
+                            <span class="w-2 h-2 bg-[#0ea5e9] rounded-sm"></span>
+                            Fundamentos Sólidos
+                        </h3>
+                        <ul class="skill-list flex flex-col gap-2">
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">01</span> Lógica de Programação
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">02</span> HTML Semântico, CSS & JavaScript
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">03</span> Git & GitHub
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">04</span> Excel & SAP/ERP
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">05</span> Levantamento de Requisitos
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">06</span> Documentação Técnica & Suporte
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group industrial-card flex flex-col h-full">
+                        <h3 class="group-title text-lg font-bold text-[#e2e8f0] mb-6 pb-2 border-b border-[#334155]/50 flex items-center gap-2">
+                            <span class="w-2 h-2 bg-[#10b981] rounded-sm"></span>
+                            Contato Prático & Aprendizado Contínuo
+                        </h3>
+                        <ul class="skill-list flex flex-col gap-2">
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">01</span> Ecossistema React (Next.js, TypeScript)
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">02</span> Bancos de Dados (Prisma, Supabase)
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">03</span> Integração de APIs (ex: OpenAI API)
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">04</span> Controladores Lógicos Programáveis (CLP)
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">05</span> Sistemas Supervisórios & Instrumentação
+                            </li>
+                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
+                                <span class="mono-detail text-xs text-[#475569]">06</span> Fundamentos de C e Java
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secao Projetos -->
+        <section id="projetos" class="section relative bg-[#16181d]/30 border-y border-[#334155]/50">
+            <div class="container max-w-7xl mx-auto">
+                <h2 class="section-title mb-10">Projetos</h2>
+                
+                <div class="projects-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    <!-- Projeto 1 -->
+                    <article class="project-card industrial-card flex flex-col h-full border-t-2 border-t-[#0ea5e9] hover:-translate-y-1 transition-transform relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-16 h-16 bg-[#0ea5e9]/5 rounded-bl-full transition-transform group-hover:scale-110" aria-hidden="true"></div>
+                        <h3 class="project-title text-xl font-bold text-[#e2e8f0] mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-[#0ea5e9]" aria-hidden="true"></span>
+                            SimmulaQuiz
+                        </h3>
+                        <p class="project-desc text-[#94a3b8] leading-relaxed text-sm flex-grow">
+                            Projeto pessoal idealizado, prototipado e conduzido com apoio intensivo de IA. O foco foi exercitar a visão de produto, organização de requisitos e ter contato prático com tecnologias modernas (Next.js, TypeScript, Prisma, OpenAI API). Uma excelente oportunidade de aprendizado sobre documentação, testes de sistema, deploy e ciclo de melhoria incremental.
+                        </p>
+                    </article>
+
+                    <!-- Projeto 2 -->
+                    <article class="project-card industrial-card flex flex-col h-full border-t-2 border-t-[#10b981] hover:-translate-y-1 transition-transform relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-16 h-16 bg-[#10b981]/5 rounded-bl-full transition-transform group-hover:scale-110" aria-hidden="true"></div>
+                        <h3 class="project-title text-xl font-bold text-[#e2e8f0] mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-[#10b981]" aria-hidden="true"></span>
+                            BarberCria
+                        </h3>
+                        <p class="project-desc text-[#94a3b8] leading-relaxed text-sm flex-grow">
+                            Desenvolvimento web focado em fundamentos. Utilização de HTML semântico, CSS organizado para layouts responsivos e JavaScript puro para validação de formulários, controle de fluxo e manipulação da interface, demonstrando forte base em lógica e boas práticas de organização de arquivos.
+                        </p>
+                    </article>
+
+                    <!-- Projeto 3 -->
+                    <article class="project-card industrial-card flex flex-col h-full border-t-2 border-t-[#f59e0b] hover:-translate-y-1 transition-transform relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-16 h-16 bg-[#f59e0b]/5 rounded-bl-full transition-transform group-hover:scale-110" aria-hidden="true"></div>
+                        <h3 class="project-title text-xl font-bold text-[#e2e8f0] mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-[#f59e0b]" aria-hidden="true"></span>
+                            Projetos Base em C
+                        </h3>
+                        <p class="project-desc text-[#94a3b8] leading-relaxed text-sm flex-grow">
+                            Criação de soluções como uma calculadora estruturada e uma máquina emissora de fichas em C. Projetos focados em consolidar a lógica de programação através do uso intensivo de condicionais, laços de repetição, funções e estruturação algorítmica.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secao Formacao -->
+        <section id="formacao" class="section bg-[#16181d]/30 border-t border-[#334155]/50">
+            <div class="container max-w-5xl mx-auto">
+                <h2 class="section-title mb-10">Formação Acadêmica</h2>
+                <div class="education-list grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <article class="education-card industrial-card relative pl-6">
+                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-[#0ea5e9] rounded-l-md" aria-hidden="true"></div>
+                        <h3 class="course-name text-lg font-bold text-[#e2e8f0] mb-2">Análise e Desenvolvimento de Sistemas</h3>
+                        <p class="institution mono-detail text-sm text-[#94a3b8]">Universidade Veiga de Almeida <span class="text-[#f59e0b] ml-1">&mdash; Em andamento</span></p>
+                    </article>
+
+                    <article class="education-card industrial-card relative pl-6">
+                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-[#10b981] rounded-l-md" aria-hidden="true"></div>
+                        <h3 class="course-name text-lg font-bold text-[#e2e8f0] mb-2">Técnico em Automação Industrial</h3>
+                        <p class="institution mono-detail text-sm text-[#94a3b8]">SENAI <span class="text-[#f59e0b] ml-1">&mdash; Em andamento</span></p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Secao Contato -->
+        <section id="contato" class="section relative">
+            <div class="container max-w-4xl mx-auto">
+                <div class="industrial-card text-center p-8 md:p-12 relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0ea5e9] via-[#10b981] to-[#0ea5e9] opacity-70 group-hover:opacity-100 transition-opacity"></div>
+                    <h2 class="section-title !border-l-0 !pl-0 mb-4 inline-block">Contato</h2>
+                    <p class="contact-text text-[#94a3b8] text-lg mb-8">Aberto a oportunidades em:</p>
+                    
+                    <ul class="opportunities-list flex flex-wrap justify-center gap-3 mb-10">
+                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">Estágio em TI/Desenvolvimento</li>
+                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">Estágio em Automação Industrial</li>
+                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">Suporte/Implantação de Sistemas</li>
+                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">ERP/SAP e processos industriais</li>
+                    </ul>
+                    
+                    <ul class="contact-links flex flex-col sm:flex-row justify-center gap-4">
+                        <li class="w-full sm:w-auto"><a href="mailto:trab.pedro@gmail.com" class="btn btn-primary w-full flex justify-center">E-mail</a></li>
+                        <li class="w-full sm:w-auto"><a href="https://www.linkedin.com/in/pedrohmbernardes/" target="_blank" rel="noopener noreferrer" class="btn btn-outline w-full flex justify-center">LinkedIn</a></li>
+                        <li class="w-full sm:w-auto"><a href="https://github.com/pedrohmbernardes" target="_blank" rel="noopener noreferrer" class="btn btn-outline w-full flex justify-center">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodape -->
+    <footer class="footer bg-[#0f1115] border-t border-[#334155]/30 py-8 mt-12">
+        <div class="container max-w-5xl mx-auto flex flex-col items-center justify-center text-center gap-2">
+            <p class="text-[#64748b] text-sm">&copy; 2026 Pedro Bernardes. Todos os direitos reservados.</p>
+            <p class="footer-tagline mono-detail text-[#475569] text-xs uppercase tracking-wider">Construído com fundamentos sólidos e foco em processos.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "pedrohmbernardes",
+  "version": "1.0.0",
+  "description": "Portfólio profissional de Pedro Bernardes com foco em TI, Automação Industrial, SAP/ERP e processos industriais.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./input.css -o ./style.css",
+    "watch:css": "npx @tailwindcss/cli -i ./input.css -o ./style.css --watch",
+    "dev": "npm run watch:css"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "tailwindcss": "^4.3.0"
+  }
+}

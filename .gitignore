@@ -1,0 +1,16 @@
+# Dependências do Node
+node_modules/
+.agent/
+
+# Arquivos de log do npm
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Arquivos do sistema operacional (Opcional, mas recomendado)
+.DS_Store
+Thumbs.db
+
+# Pastas de build (Se você estiver gerando o CSS do Tailwind em uma pasta específica de distribuição)
+# dist/
+# build/
