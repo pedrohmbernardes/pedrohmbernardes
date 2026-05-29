@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0033cc,100:00e5ff&height=200&section=header&text=Pedro%20Henrique%20Bernardes&fontSize=38&fontAlignY=38&fontColor=f0f9ff&desc=Análise%20e%20Desenvolvimento%20de%20Sistemas%20%7C%20Automação%20Industrial&descAlignY=58&descSize=16&descColor=bae6fd" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0033cc,100:00e5ff&height=200&section=header&text=Pedro%20Henrique%20de%20Moura%20Bernardes&fontSize=38&fontAlignY=38&fontColor=f0f9ff&desc=Análise%20e%20Desenvolvimento%20de%20Sistemas%20%7C%20Automação%20Industrial&descAlignY=58&descSize=16&descColor=bae6fd" alt="header" />
 
 </div>
 

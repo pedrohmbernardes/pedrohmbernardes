@@ -254,25 +254,25 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
     const canvas = document.getElementById("particle-canvas");
     if (!canvas) return;
-    
+
     const ctx = canvas.getContext("2d");
     let particlesArray = [];
-    
+
     // Cores do Design System: Ciano, Esmeralda, Âmbar
     const colors = ["#0ea5e9", "#10b981", "#f59e0b"];
-    
+
     // Ajusta o tamanho do canvas
     function setCanvasSize() {
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
     }
-    
+
     // Otimização para resize (Recalcula sem quebrar)
     window.addEventListener("resize", () => {
         setCanvasSize();
         initParticles();
     });
-    
+
     // Classe da Partícula
     class Particle {
         constructor() {
@@ -286,12 +286,12 @@ document.addEventListener("DOMContentLoaded", () => {
             this.fadeSpeed = Math.random() * 0.005 + 0.001;
             this.fadingOut = Math.random() > 0.5;
         }
-        
+
         update() {
             // Física de movimento
             this.x += this.speedX;
             this.y += this.speedY;
-            
+
             // Loop infinito: se sair por cima, nasce embaixo
             if (this.y < 0) {
                 this.y = canvas.height;
@@ -300,7 +300,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (this.x < 0 || this.x > canvas.width) {
                 this.speedX *= -1;
             }
-            
+
             // Efeito de oscilação luminosa (Pulse)
             if (this.fadingOut) {
                 this.opacity -= this.fadeSpeed;
@@ -310,7 +310,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (this.opacity >= 0.8) this.fadingOut = true;
             }
         }
-        
+
         draw() {
             ctx.globalAlpha = this.opacity;
             ctx.fillStyle = this.color;
@@ -319,7 +319,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ctx.fill();
         }
     }
-    
+
     // Inicialização da Matriz de Partículas
     function initParticles() {
         particlesArray = [];
@@ -329,7 +329,7 @@ document.addEventListener("DOMContentLoaded", () => {
             particlesArray.push(new Particle());
         }
     }
-    
+
     // Ciclo de Varredura de Animação
     function animateParticles() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -339,7 +339,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         requestAnimationFrame(animateParticles);
     }
-    
+
     // Sequência de Boot
     setCanvasSize();
     initParticles();
