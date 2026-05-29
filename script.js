@@ -1,24 +1,24 @@
 document.addEventListener("DOMContentLoaded", () => {
-    // 1. Navegação Suave com Offset para Header Sticky
+    // 1. Navegação Suave (Aplica para TODOS os links internos, incluindo os botões)
     const header = document.querySelector(".header");
-    const navLinks = document.querySelectorAll('a[href^="#"]');
-    
-    navLinks.forEach(link => {
-        link.addEventListener("click", function(e) {
+    const allInternalLinks = document.querySelectorAll('a[href^="#"]');
+
+    allInternalLinks.forEach(link => {
+        link.addEventListener("click", function (e) {
             const targetId = this.getAttribute("href");
             if (targetId === "#") return;
-            
+
             const targetElement = document.querySelector(targetId);
             if (!targetElement) return;
-            
+
             e.preventDefault();
-            
+
             const headerHeight = header ? header.offsetHeight : 0;
             const elementPosition = targetElement.getBoundingClientRect().top;
             const offsetPosition = elementPosition + window.scrollY - headerHeight - 20;
-            
+
             const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-            
+
             window.scrollTo({
                 top: offsetPosition,
                 behavior: prefersReducedMotion ? "auto" : "smooth"
@@ -26,7 +26,10 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // 2. Estado Ativo na Navegação com IntersectionObserver
+    // 2. Estado Ativo na Navegação com IntersectionObserver (APENAS PARA O MENU!)
+    // Mudamos o seletor para pegar apenas os links que têm a classe .nav-link
+    const navMenuLinks = document.querySelectorAll('.nav-link');
+
     if ("IntersectionObserver" in window) {
         const sections = document.querySelectorAll("section[id]");
         const observerOptions = {
@@ -34,13 +37,13 @@ document.addEventListener("DOMContentLoaded", () => {
             rootMargin: "-20% 0px -60% 0px",
             threshold: 0
         };
-        
+
         const observerCallback = (entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     const currentId = entry.target.getAttribute("id");
-                    
-                    navLinks.forEach(link => {
+
+                    navMenuLinks.forEach(link => {
                         const linkHref = link.getAttribute("href");
                         if (linkHref === `#${currentId}`) {
                             link.classList.remove("text-[#94a3b8]");
@@ -55,9 +58,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             });
         };
-        
+
         const observer = new IntersectionObserver(observerCallback, observerOptions);
-        
+
         sections.forEach(section => {
             observer.observe(section);
         });
@@ -70,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (mobileMenuBtn && mobileMenu) {
         const toggleMenu = () => {
             const isExpanded = mobileMenuBtn.getAttribute("aria-expanded") === "true";
-            
+
             if (isExpanded) {
                 // Fechar menu
                 mobileMenu.classList.add("hidden");
@@ -85,7 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
         mobileMenuBtn.addEventListener("click", toggleMenu);
 
         // Fechar ao clicar em um link
-        navLinks.forEach(link => {
+        navMenuLinks.forEach(link => {
             link.addEventListener("click", () => {
                 if (!mobileMenu.classList.contains("hidden") && window.innerWidth < 768) {
                     toggleMenu();
@@ -105,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 4. Animação Reveal ao Rolar (Scroll)
     const revealElements = document.querySelectorAll(".reveal");
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    
+
     if ("IntersectionObserver" in window && !prefersReducedMotion) {
         const revealOptions = {
             root: null,
@@ -123,7 +126,7 @@ document.addEventListener("DOMContentLoaded", () => {
         };
 
         const revealObserver = new IntersectionObserver(revealCallback, revealOptions);
-        
+
         revealElements.forEach(el => {
             revealObserver.observe(el);
         });
@@ -136,7 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 5. Botão Voltar ao Topo (SCADA Up-Link)
     const backToTopBtn = document.getElementById("back-to-top");
-    
+
     if (backToTopBtn) {
         window.addEventListener("scroll", () => {
             if (window.scrollY > 300) {
@@ -158,7 +161,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 6. Timeline Dinâmica e Scroll Progress
     const timelines = document.querySelectorAll(".timeline");
-    
+
     if (timelines.length > 0 && !prefersReducedMotion) {
         const timelineItemOptions = {
             root: null,
@@ -188,18 +191,18 @@ document.addEventListener("DOMContentLoaded", () => {
             timelines.forEach(timeline => {
                 const rect = timeline.getBoundingClientRect();
                 const windowHeight = window.innerHeight;
-                
+
                 // Timeline começa a preencher quando entra 30% na tela
-                const startOffset = windowHeight * 0.7; 
-                
+                const startOffset = windowHeight * 0.7;
+
                 let progress = 0;
-                
+
                 if (rect.top <= startOffset) {
                     const totalScroll = rect.height;
                     const currentScroll = startOffset - rect.top;
                     progress = Math.min(Math.max(currentScroll / totalScroll, 0), 1);
                 }
-                
+
                 timeline.style.setProperty("--timeline-progress", progress);
             });
             ticking = false;
@@ -215,17 +218,17 @@ document.addEventListener("DOMContentLoaded", () => {
         document.querySelectorAll(".timeline-item").forEach(item => {
             timelineItemObserver.observe(item);
         });
-        
+
         updateTimelineProgress();
     }
 
     // 7. Interactive Cards (Glow / Glare Effect)
     const systemCards = document.querySelectorAll(".system-card");
-    
+
     if (systemCards.length > 0 && !prefersReducedMotion) {
         // Usa requestAnimationFrame para não engasgar no mousemove
         let mouseTicking = false;
-        
+
         systemCards.forEach(card => {
             card.addEventListener("mousemove", (e) => {
                 if (!mouseTicking) {
@@ -233,7 +236,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         const rect = card.getBoundingClientRect();
                         const x = e.clientX - rect.left;
                         const y = e.clientY - rect.top;
-                        
+
                         card.style.setProperty("--mouse-x", `${x}px`);
                         card.style.setProperty("--mouse-y", `${y}px`);
                         mouseTicking = false;
