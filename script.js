@@ -133,4 +133,114 @@ document.addEventListener("DOMContentLoaded", () => {
             el.classList.add("reveal-visible");
         });
     }
+
+    // 5. Botão Voltar ao Topo (SCADA Up-Link)
+    const backToTopBtn = document.getElementById("back-to-top");
+    
+    if (backToTopBtn) {
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove("opacity-0", "translate-y-10", "pointer-events-none");
+                backToTopBtn.classList.add("opacity-100", "translate-y-0", "pointer-events-auto");
+            } else {
+                backToTopBtn.classList.add("opacity-0", "translate-y-10", "pointer-events-none");
+                backToTopBtn.classList.remove("opacity-100", "translate-y-0", "pointer-events-auto");
+            }
+        });
+
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: prefersReducedMotion ? "auto" : "smooth"
+            });
+        });
+    }
+
+    // 6. Timeline Dinâmica e Scroll Progress
+    const timelines = document.querySelectorAll(".timeline");
+    
+    if (timelines.length > 0 && !prefersReducedMotion) {
+        const timelineItemOptions = {
+            root: null,
+            rootMargin: "-20% 0px -40% 0px",
+            threshold: 0
+        };
+
+        const timelineItemObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("timeline-item-active");
+                    entry.target.classList.remove("timeline-item-passed");
+                } else {
+                    entry.target.classList.remove("timeline-item-active");
+                    if (entry.boundingClientRect.y < 0) {
+                        entry.target.classList.add("timeline-item-passed");
+                    } else {
+                        entry.target.classList.remove("timeline-item-passed");
+                    }
+                }
+            });
+        }, timelineItemOptions);
+
+        let ticking = false;
+
+        const updateTimelineProgress = () => {
+            timelines.forEach(timeline => {
+                const rect = timeline.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                // Timeline começa a preencher quando entra 30% na tela
+                const startOffset = windowHeight * 0.7; 
+                
+                let progress = 0;
+                
+                if (rect.top <= startOffset) {
+                    const totalScroll = rect.height;
+                    const currentScroll = startOffset - rect.top;
+                    progress = Math.min(Math.max(currentScroll / totalScroll, 0), 1);
+                }
+                
+                timeline.style.setProperty("--timeline-progress", progress);
+            });
+            ticking = false;
+        };
+
+        window.addEventListener("scroll", () => {
+            if (!ticking) {
+                window.requestAnimationFrame(updateTimelineProgress);
+                ticking = true;
+            }
+        }, { passive: true });
+
+        document.querySelectorAll(".timeline-item").forEach(item => {
+            timelineItemObserver.observe(item);
+        });
+        
+        updateTimelineProgress();
+    }
+
+    // 7. Interactive Cards (Glow / Glare Effect)
+    const systemCards = document.querySelectorAll(".system-card");
+    
+    if (systemCards.length > 0 && !prefersReducedMotion) {
+        // Usa requestAnimationFrame para não engasgar no mousemove
+        let mouseTicking = false;
+        
+        systemCards.forEach(card => {
+            card.addEventListener("mousemove", (e) => {
+                if (!mouseTicking) {
+                    window.requestAnimationFrame(() => {
+                        const rect = card.getBoundingClientRect();
+                        const x = e.clientX - rect.left;
+                        const y = e.clientY - rect.top;
+                        
+                        card.style.setProperty("--mouse-x", `${x}px`);
+                        card.style.setProperty("--mouse-y", `${y}px`);
+                        mouseTicking = false;
+                    });
+                    mouseTicking = true;
+                }
+            });
+        });
+    }
 });

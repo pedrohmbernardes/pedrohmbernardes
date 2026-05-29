@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Grid Pattern -->
+    <pattern id="blueprint-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5" stroke-dasharray="2,2"/>
+    </pattern>
+    <pattern id="blueprint-grid-large" width="160" height="160" patternUnits="userSpaceOnUse">
+      <rect width="160" height="160" fill="url(#blueprint-grid)" />
+      <path d="M 160 0 L 0 0 0 160" fill="none" stroke="#334155" stroke-width="1"/>
+    </pattern>
+    <!-- Glow filter for LED -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0f1115" />
+  <rect width="1200" height="630" fill="url(#blueprint-grid-large)" opacity="0.4" />
+
+  <!-- Outer Frame (System Card) -->
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#334155" stroke-width="2" rx="4" />
+  
+  <!-- Corner Crosshairs -->
+  <path d="M 30 50 L 50 50 M 50 30 L 50 50" stroke="#0ea5e9" stroke-width="2" fill="none"/>
+  <path d="M 1170 50 L 1150 50 M 1150 30 L 1150 50" stroke="#0ea5e9" stroke-width="2" fill="none"/>
+  <path d="M 30 580 L 50 580 M 50 600 L 50 580" stroke="#0ea5e9" stroke-width="2" fill="none"/>
+  <path d="M 1170 580 L 1150 580 M 1150 600 L 1150 580" stroke="#0ea5e9" stroke-width="2" fill="none"/>
+
+  <!-- Top Status Bar -->
+  <rect x="40" y="40" width="1120" height="40" fill="#1e293b" opacity="0.8" rx="4" />
+  
+  <!-- Left Top Details (LED Status) -->
+  <rect x="60" y="52" width="16" height="16" fill="#10b981" rx="8" filter="url(#glow)"/>
+  <text x="90" y="65" font-family="'Courier New', monospace" font-size="14" fill="#10b981" font-weight="bold" letter-spacing="2">SYSTEM ONLINE</text>
+  
+  <!-- Right Top Details -->
+  <text x="1100" y="65" font-family="'Courier New', monospace" font-size="14" fill="#64748b" text-anchor="end" letter-spacing="1">COMMS-READY // v1.0.0</text>
+
+  <!-- Main Content Box -->
+  <g transform="translate(100, 280)">
+    <!-- Label Superior -->
+    <rect x="0" y="-120" width="110" height="30" fill="#475569" opacity="0.15" rx="4" stroke="#475569" stroke-width="1"/>
+    <text x="15" y="-100" font-family="'Courier New', monospace" font-size="14" fill="#64748b" font-weight="bold" letter-spacing="1">PROFILE-ID</text>
+
+    <!-- Title -->
+    <text x="0" y="-10" font-family="Arial, sans-serif" font-size="80" font-weight="bold" fill="#e2e8f0" letter-spacing="-1">
+      Pedro Bernardes
+    </text>
+    
+    <!-- Subtitle / Tagline -->
+    <text x="0" y="50" font-family="'Courier New', monospace" font-size="28" fill="#0ea5e9" letter-spacing="1">
+      TI • Automação Industrial • SAP/ERP • Processos
+    </text>
+    
+    <!-- Third Line -->
+    <text x="0" y="100" font-family="Arial, sans-serif" font-size="24" fill="#94a3b8">
+      Conectando Operação e Tecnologia
+    </text>
+  </g>
+
+  <!-- Bottom Decorative Elements -->
+  <!-- Tech chips simulation -->
+  <rect x="100" y="520" width="140" height="30" fill="#1e2128" stroke="#334155" rx="4" />
+  <text x="170" y="540" font-family="'Courier New', monospace" font-size="12" fill="#94a3b8" text-anchor="middle">HTML/CSS/JS</text>
+
+  <rect x="250" y="520" width="120" height="30" fill="#1e2128" stroke="#334155" rx="4" />
+  <text x="310" y="540" font-family="'Courier New', monospace" font-size="12" fill="#94a3b8" text-anchor="middle">C/C++ Base</text>
+
+  <rect x="380" y="520" width="150" height="30" fill="#1e2128" stroke="#334155" rx="4" />
+  <text x="455" y="540" font-family="'Courier New', monospace" font-size="12" fill="#94a3b8" text-anchor="middle">SAP/ERP Operation</text>
+
+  <!-- Right tech bar graph -->
+  <line x1="950" y1="535" x2="1100" y2="535" stroke="#334155" stroke-width="2" />
+  <circle cx="950" cy="535" r="4" fill="#0ea5e9" />
+  <circle cx="1025" cy="535" r="4" fill="#10b981" filter="url(#glow)"/>
+  <circle cx="1100" cy="535" r="4" fill="#334155" />
+
+</svg>

@@ -1,28 +1,46 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pedro Bernardes | Portfólio Profissional</title>
-    
-    <meta name="description" content="Portfólio profissional de Pedro Bernardes. Transição estruturada para Tecnologia, unindo sólida experiência em SAP/ERP e processos industriais ao desenvolvimento web e automação industrial.">
-    <meta name="author" content="Pedro Bernardes">
-    <meta name="keywords" content="Pedro Bernardes, Portfólio, TI, Desenvolvimento Web, Automação Industrial, SAP, ERP, Processos Industriais, Suporte, Melhoria Contínua">
-    
-    <!-- Open Graph (Compartilhamento) -->
-    <meta property="og:title" content="Pedro Bernardes | Portfólio Profissional">
-    <meta property="og:description" content="Profissional em transição para tecnologia, com base em SAP/ERP, processos industriais, suporte e desenvolvimento web.">
-    <meta property="og:type" content="website">
-    <!-- <meta property="og:url" content="https://seudominio.com.br"> -->
-    <!-- <meta property="og:image" content="https://seusite.com.br/assets/og-image.jpg"> -->
+    <title>Pedro Bernardes | Portfólio de TI & Automação Industrial</title>
 
-    <!-- Favicon Placeholder -->
-    <!-- <link rel="icon" href="assets/favicon.ico" type="image/x-icon"> -->
+    <!-- Meta Tags Básicas -->
+    <meta name="description"
+        content="Portfólio de Pedro Bernardes. Transição estruturada para Tecnologia, unindo sólida experiência em SAP/ERP e processos industriais ao desenvolvimento web e automação.">
+    <meta name="author" content="Pedro Bernardes">
+    <meta name="keywords"
+        content="Pedro Bernardes, Portfólio, TI, Desenvolvimento Web, Automação Industrial, SAP, ERP, Processos Industriais, Suporte, Melhoria Contínua">
+    <meta name="theme-color" content="#0f1115">
+    <link rel="canonical" href="https://www.pedrohmbernardes.com.br">
+
+    <!-- Open Graph / LinkedIn / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.pedrohmbernardes.com.br">
+    <meta property="og:title" content="Pedro Bernardes | Portfólio de TI & Automação">
+    <meta property="og:description"
+        content="Profissional unindo base sólida em processos e SAP/ERP ao desenvolvimento de sistemas e automação.">
+    <meta property="og:image" content="https://www.pedrohmbernardes.com.br/assets/og-image.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.pedrohmbernardes.com.br">
+    <meta name="twitter:title" content="Pedro Bernardes | Portfólio de TI & Automação">
+    <meta name="twitter:description"
+        content="Profissional unindo base sólida em processos e SAP/ERP ao desenvolvimento de sistemas e automação.">
+    <meta name="twitter:image" content="https://www.pedrohmbernardes.com.br/assets/og-image.jpg">
+
+    <!-- Favicon (Microetapa 6.5) -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon-phmb-svg.svg">
+    <link rel="alternate icon" type="image/png" href="assets/favicon-phmb.png">
 
     <!-- Google Fonts: Inter (Corpo) e Roboto Mono (Detalhes Técnicos) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
 
     <!-- Estilo Futuro -->
     <link rel="stylesheet" href="style.css">
@@ -30,6 +48,7 @@
     <!-- Script Futuro -->
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
     <!-- Skip Link para Acessibilidade -->
@@ -40,211 +59,1008 @@
         <div class="header-container container py-4 flex flex-col md:flex-row md:items-center justify-between">
             <div class="flex items-center justify-between w-full md:w-auto">
                 <div class="flex flex-col items-start">
-                    <h1 class="logo text-xl md:text-2xl font-bold tracking-tight text-[#e2e8f0]">Pedro Bernardes</h1>
-                    <p class="tagline text-xs md:text-sm text-[#94a3b8] mt-1 mono-detail uppercase tracking-wider">TI, Automação Industrial e Processos</p>
+                    <h1
+                        class="logo text-xl md:text-2xl font-bold tracking-tight text-[#e2e8f0] flex items-center gap-3">
+                        Pedro Bernardes <span class="scada-led scada-online led-pulse" aria-hidden="true"
+                            title="System Online"></span></h1>
+                    <p class="tagline text-xs md:text-sm text-[#94a3b8] mt-1 mono-detail uppercase tracking-wider">TI,
+                        Automação Industrial e Processos</p>
                 </div>
                 <!-- Botão Menu Mobile -->
-                <button type="button" id="mobile-menu-btn" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-[#94a3b8] hover:text-[#e2e8f0] hover:bg-[#1e2128] focus:outline-none focus:ring-1 focus:ring-[#0ea5e9] transition-colors" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu de navegação">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                <button type="button" id="mobile-menu-btn"
+                    class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-[#94a3b8] hover:text-[#e2e8f0] hover:bg-[#1e2128] focus:outline-none focus:ring-1 focus:ring-[#0ea5e9] transition-colors"
+                    aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu de navegação">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
                     </svg>
                 </button>
             </div>
-            
-            <nav id="mobile-menu" class="nav w-full md:w-auto hidden md:block mt-4 md:mt-0" aria-label="Navegação Principal">
-                <ul class="nav-list flex flex-col md:flex-row items-center justify-center md:justify-end gap-y-4 gap-x-6 text-sm font-medium border-t border-[#334155]/50 md:border-none pt-4 md:pt-0">
-                    <li><a href="#sobre" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Sobre</a></li>
-                    <li><a href="#experiencia" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Experiência</a></li>
-                    <li><a href="#competencias" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Competências</a></li>
-                    <li><a href="#projetos" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Projetos</a></li>
-                    <li><a href="#formacao" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Formação</a></li>
-                    <li><a href="#contato" class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block">Contato</a></li>
+
+            <nav id="mobile-menu" class="nav w-full md:w-auto hidden md:block mt-4 md:mt-0"
+                aria-label="Navegação Principal">
+                <ul
+                    class="nav-list flex flex-col md:flex-row items-center justify-center md:justify-end gap-y-4 gap-x-6 text-sm font-medium border-t border-[#334155]/50 md:border-none pt-4 md:pt-0">
+                    <li><a href="#sobre"
+                            class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block whitespace-nowrap">Sobre</a>
+                    </li>
+                    <li><a href="#experiencia"
+                            class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block whitespace-nowrap">Experiência</a>
+                    </li>
+                    <li><a href="#competencias"
+                            class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block whitespace-nowrap">Competências</a>
+                    </li>
+                    <li><a href="#projetos"
+                            class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block whitespace-nowrap">Projetos</a>
+                    </li>
+                    <li><a href="#formacao"
+                            class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block whitespace-nowrap">Formação</a>
+                    </li>
+                    <li><a href="#contato"
+                            class="nav-link text-[#94a3b8] hover:text-[#0ea5e9] transition-colors w-full text-center block md:inline-block whitespace-nowrap">Contato</a>
+                    </li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <!-- Conteudo Principal -->
-    <main id="main-content">
+    <main id="main-content" class="industrial-system-bg">
 
         <!-- Secao Hero -->
-        <section id="hero" class="section hero-section relative flex items-center justify-center min-h-[80vh] industrial-grid-bg">
-            <div class="container relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto">
-                <h2 class="hero-title text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#e2e8f0] mb-6 text-balance glow-accent">
-                    Conectando Operação e Tecnologia
-                </h2>
-                <p class="hero-subtitle text-lg md:text-xl text-[#94a3b8] mb-10 max-w-2xl text-balance">
-                    Traduzindo desafios industriais e corporativos em soluções sistêmicas organizadas e eficientes.
-                </p>
-                <div class="hero-actions flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-                    <a href="#projetos" class="btn btn-primary w-full sm:w-auto">Ver Projetos</a>
-                    <a href="#contato" class="btn btn-secondary w-full sm:w-auto">Entrar em Contato</a>
+        <section id="hero"
+            class="section hero-section relative flex items-center min-h-[85vh] lg:min-h-[90vh] pt-28 pb-16 overflow-hidden">
+            <!-- Circuit Pulse Effect -->
+            <div class="circuit-pulse-container absolute inset-0 pointer-events-none opacity-30" aria-hidden="true">
+                <div
+                    class="circuit-pulse-line h-px w-full bg-linear-to-r from-transparent via-[#0ea5e9] to-transparent absolute top-[20%]">
+                </div>
+                <div
+                    class="circuit-pulse-line h-px w-full bg-linear-to-r from-transparent via-[#0ea5e9] to-transparent absolute top-[70%] animation-delay-2000">
+                </div>
+                <div
+                    class="circuit-pulse-line w-px h-full bg-linear-to-b from-transparent via-[#10b981] to-transparent absolute left-[20%] animation-delay-1000">
+                </div>
+                <div
+                    class="circuit-pulse-line w-px h-full bg-linear-to-b from-transparent via-[#0ea5e9] to-transparent absolute right-[15%] animation-delay-2000">
+                </div>
+            </div>
+
+            <div class="container relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+
+                    <!-- Coluna Principal (Texto e CTAs) -->
+                    <div
+                        class="lg:col-span-7 xl:col-span-8 flex flex-col items-center lg:items-start text-center lg:text-left">
+                        <!-- Eyebrow / Sys-label -->
+                        <div class="flex items-center gap-3 mb-6 sys-boot">
+                            <span class="sys-label sys-label-accent text-xs">SYS-CORE READY</span>
+                            <span class="h-px w-8 sm:w-12 bg-[#334155]/80 hidden sm:block"></span>
+                            <span class="text-[10px] sm:text-xs font-mono text-[#64748b] tracking-wider uppercase">Init
+                                Sequence</span>
+                        </div>
+
+                        <h2 class="hero-title text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#e2e8f0] mb-6 text-balance glow-accent leading-tight sys-boot"
+                            style="animation-delay: 0.1s;">
+                            Conectando <span
+                                class="text-transparent bg-clip-text bg-linear-to-r from-[#0ea5e9] to-[#10b981]">Operação</span>
+                            e Tecnologia
+                        </h2>
+
+                        <p class="hero-subtitle text-lg sm:text-xl text-[#94a3b8] mb-10 max-w-2xl text-balance leading-relaxed sys-boot"
+                            style="animation-delay: 0.2s;">
+                            Traduzindo desafios industriais e corporativos em soluções sistêmicas organizadas e
+                            eficientes. Uma transição sólida baseada em processos estruturados.
+                        </p>
+
+                        <div class="hero-actions w-full sm:w-auto flex flex-col items-center lg:items-start gap-4 sys-boot"
+                            style="animation-delay: 0.3s;">
+                            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                                <a href="#projetos"
+                                    class="btn btn-primary w-full sm:w-auto flex justify-center items-center text-sm py-3 px-8 group text-[#0f1115] font-semibold">
+                                    Ver Projetos
+                                    <svg class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" fill="none"
+                                        stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                    </svg>
+                                </a>
+                                <a href="#contato"
+                                    class="btn btn-secondary w-full sm:w-auto flex justify-center items-center text-sm py-3 px-8">Entrar
+                                    em Contato</a>
+                            </div>
+
+                            <!-- Linha de Apoio -->
+                            <div
+                                class="flex items-center gap-2 mt-2 text-[#64748b] bg-[#0f1115]/50 px-3 py-1.5 rounded-full border border-[#334155]/30">
+                                <span class="scada-led scada-online led-pulse shrink-0" aria-hidden="true"></span>
+                                <span class="text-[10px] sm:text-xs font-mono tracking-wide uppercase">Disponível para
+                                    estágio em TI, Automação e Sistemas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Secundária (Painel Técnico / Status Card) -->
+                    <div class="lg:col-span-5 xl:col-span-4 w-full mt-8 lg:mt-0 sys-boot"
+                        style="animation-delay: 0.4s;">
+                        <div
+                            class="system-card crosshair-corner p-6 relative overflow-hidden bg-[#0f1115]/80 backdrop-blur-sm border border-[#334155]/50 group">
+                            <div
+                                class="absolute inset-0 industrial-grid-bg opacity-10 pointer-events-none transition-opacity duration-500 group-hover:opacity-20">
+                            </div>
+
+                            <!-- Glare dinâmico reutilizando a classe existente (hover/desktop) -->
+                            <div class="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                                style="background: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(14, 165, 233, 0.05), transparent 40%); z-index: 0;">
+                            </div>
+
+                            <header
+                                class="flex justify-between items-center pb-4 mb-5 border-b border-[#334155]/50 relative z-10">
+                                <span class="text-[#94a3b8] text-xs font-mono tracking-wider uppercase">System
+                                    Architecture</span>
+                                <span
+                                    class="text-[#10b981] text-xs font-mono tracking-widest font-bold flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-[#10b981] animate-pulse"></span>
+                                    ONLINE
+                                </span>
+                            </header>
+
+                            <div class="space-y-6 relative z-10">
+                                <!-- Module 1 -->
+                                <div>
+                                    <div class="flex justify-between text-xs font-mono text-[#cbd5e1] mb-2">
+                                        <span class="flex items-center gap-2"><svg class="w-3.5 h-3.5 text-[#0ea5e9]"
+                                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                            </svg> TI & Dev Web</span>
+                                        <span class="text-[#0ea5e9]">Active</span>
+                                    </div>
+                                    <div class="h-1.5 w-full bg-[#1e2128] rounded-full overflow-hidden">
+                                        <div
+                                            class="h-full bg-linear-to-r from-[#0ea5e9] to-[#38bdf8] w-[85%] rounded-full relative">
+                                            <div class="absolute inset-0 bg-white/20 w-full h-full animate-pulse"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Module 2 -->
+                                <div>
+                                    <div class="flex justify-between text-xs font-mono text-[#cbd5e1] mb-2">
+                                        <span class="flex items-center gap-2"><svg class="w-3.5 h-3.5 text-[#10b981]"
+                                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
+                                                </path>
+                                            </svg> Automação Industrial</span>
+                                        <span class="text-[#10b981]">Active</span>
+                                    </div>
+                                    <div class="h-1.5 w-full bg-[#1e2128] rounded-full overflow-hidden">
+                                        <div
+                                            class="h-full bg-linear-to-r from-[#10b981] to-[#34d399] w-[75%] rounded-full">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Module 3 -->
+                                <div>
+                                    <div class="flex justify-between text-xs font-mono text-[#cbd5e1] mb-2">
+                                        <span class="flex items-center gap-2"><svg class="w-3.5 h-3.5 text-[#f59e0b]"
+                                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                                </path>
+                                            </svg> SAP / ERP / Processos</span>
+                                        <span class="text-[#f59e0b]">Solid Base</span>
+                                    </div>
+                                    <div class="h-1.5 w-full bg-[#1e2128] rounded-full overflow-hidden">
+                                        <div
+                                            class="h-full bg-linear-to-r from-[#f59e0b] to-[#fbbf24] w-[95%] rounded-full">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="mt-6 pt-5 border-t border-[#334155]/50 flex flex-wrap gap-2 relative z-10 justify-center lg:justify-start">
+                                <span
+                                    class="px-2 py-1 bg-[#0f1115] text-[#94a3b8] text-[10px] font-mono border border-[#334155]/50 rounded uppercase tracking-wider">Frontend</span>
+                                <span
+                                    class="px-2 py-1 bg-[#0f1115] text-[#94a3b8] text-[10px] font-mono border border-[#334155]/50 rounded uppercase tracking-wider">Backend</span>
+                                <span
+                                    class="px-2 py-1 bg-[#0f1115] text-[#94a3b8] text-[10px] font-mono border border-[#334155]/50 rounded uppercase tracking-wider">SCADA</span>
+                                <span
+                                    class="px-2 py-1 bg-[#0f1115] text-[#94a3b8] text-[10px] font-mono border border-[#334155]/50 rounded uppercase tracking-wider">Logística</span>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </section>
 
         <!-- Secao Sobre -->
-        <section id="sobre" class="section bg-[#16181d]/30">
-            <div class="container max-w-4xl mx-auto">
-                <h2 class="section-title">Sobre Mim</h2>
-                <div class="about-content space-y-6 text-[#94a3b8] text-base md:text-lg leading-relaxed text-balance">
-                    <p>
-                        Sou um profissional em transição estruturada para a área de Tecnologia. Trago comigo uma sólida base no ambiente industrial e operacional, com vivência prática em faturamento, estoque, logística e rotinas fiscais.
-                    </p>
-                    <p>
-                        Tenho experiência real na interface entre operação e TI: atuando com SAP/ERP, prestando suporte a usuários, participando da implantação de sistemas e focando sempre na rastreabilidade e na melhoria contínua dos processos. Hoje, aplico essa visão de negócio e resolução de problemas no Desenvolvimento Web e na Automação Industrial.
-                    </p>
+        <section id="sobre" class="section relative">
+            <div class="container max-w-6xl mx-auto">
+                <h2 class="section-title reveal"><span class="mono-detail text-sm text-[#475569] mr-2">01 //</span>Sobre
+                    Mim</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    <!-- Coluna de Texto Principal -->
+                    <div class="lg:col-span-7 xl:col-span-8 space-y-8">
+                        <div
+                            class="about-content space-y-6 text-[#94a3b8] text-base md:text-lg leading-relaxed text-balance reveal">
+                            <p>
+                                Sou um profissional em <strong class="text-[#e2e8f0] font-semibold">transição
+                                    estruturada para a área de Tecnologia</strong>. Trago comigo uma sólida base no
+                                ambiente industrial e operacional, com vivência prática em faturamento, estoque,
+                                logística e rotinas fiscais.
+                            </p>
+                            <p>
+                                Tenho experiência real na <strong class="text-[#e2e8f0] font-semibold">interface entre
+                                    operação e TI</strong>: atuando com <strong
+                                    class="text-[#0ea5e9] font-medium">SAP/ERP</strong>, prestando suporte a usuários,
+                                participando da implantação de sistemas e focando sempre na rastreabilidade e na
+                                melhoria contínua dos processos.
+                            </p>
+                            <p>
+                                Hoje, aplico essa visão de negócio e resolução de problemas no <strong
+                                    class="text-[#e2e8f0] font-semibold">Desenvolvimento Web e na Automação
+                                    Industrial</strong>.
+                            </p>
+                        </div>
+
+                        <!-- Destaques / Chips -->
+                        <div class="reveal pt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="tech-chip industrial-card crosshair-corner p-4 flex items-start gap-3">
+                                <span class="scada-led scada-online led-pulse mt-1.5 shrink-0"
+                                    aria-hidden="true"></span>
+                                <div>
+                                    <span class="block sys-label text-[#475569] border-[#334155] mb-2">MOMENTO
+                                        ATUAL</span>
+                                    <span class="text-sm text-[#e2e8f0] font-medium block">Estudante ADS & Téc.
+                                        Automação</span>
+                                </div>
+                            </div>
+                            <div class="tech-chip industrial-card crosshair-corner p-4 flex items-start gap-3">
+                                <span class="scada-led scada-warn mt-1.5 shrink-0" aria-hidden="true"></span>
+                                <div>
+                                    <span class="block sys-label text-[#475569] border-[#334155] mb-2">BASE
+                                        PROFISSIONAL</span>
+                                    <span class="text-sm text-[#e2e8f0] font-medium block">SAP/ERP, Logística &
+                                        Processos</span>
+                                </div>
+                            </div>
+                            <div
+                                class="tech-chip industrial-card crosshair-corner p-4 flex items-start gap-3 sm:col-span-2 md:col-span-1 lg:col-span-2 xl:col-span-1">
+                                <span class="scada-led scada-online mt-1.5 shrink-0" aria-hidden="true"></span>
+                                <div>
+                                    <span
+                                        class="block sys-label text-[#475569] border-[#334155] mb-2">DIFERENCIAL</span>
+                                    <span class="text-sm text-[#e2e8f0] font-medium block">Ponte entre operação
+                                        industrial e desenvolvimento</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna de Imagem / Profile Frame -->
+                    <div class="lg:col-span-5 xl:col-span-4 reveal">
+                        <div
+                            class="system-card industrial-card crosshair-corner profile-frame relative flex flex-col p-1.5 h-full min-h-87.5 lg:min-h-105">
+                            <!-- Header do frame -->
+                            <div
+                                class="flex justify-between items-center px-4 py-2 border-b border-[#334155]/50 mb-1.5 bg-[#0f1115]/30">
+                                <span class="sys-label sys-label-accent">USER-PROFILE</span>
+                                <span class="mono-detail text-xs text-[#475569]">ID: PB-01</span>
+                            </div>
+                            <!-- Placeholder Foto -->
+                            <div
+                                class="grow bg-[#0f1115] flex items-center justify-center relative overflow-hidden border border-[#334155]/30 group/profile">
+                                <div class="absolute inset-0 industrial-grid-bg opacity-30 z-0" aria-hidden="true">
+                                </div>
+
+                                <img src="assets/pedrobernardes-profile2.png" alt="Foto profissional de Pedro Bernardes"
+                                    loading="lazy" decoding="async"
+                                    class="absolute inset-0 w-full h-full object-cover object-top z-10 opacity-85 transition-opacity duration-500 group-hover/profile:opacity-100">
+
+                                <!-- Scanner -->
+                                <div class="profile-scanner absolute inset-x-0 top-0 h-16 bg-linear-to-b from-transparent to-[rgba(14,165,233,0.15)] border-b border-[#0ea5e9]/40 opacity-0 pointer-events-none z-20"
+                                    aria-hidden="true"></div>
+
+                                <!-- Decorative UI elements -->
+                                <div class="absolute top-4 left-4 w-3 h-3 border-t-2 border-l-2 border-[#0ea5e9]/50 z-20"
+                                    aria-hidden="true"></div>
+                                <div class="absolute bottom-4 right-4 w-3 h-3 border-b-2 border-r-2 border-[#0ea5e9]/50 z-20"
+                                    aria-hidden="true"></div>
+                            </div>
+                            <!-- Footer do frame -->
+                            <div
+                                class="mt-1.5 px-4 py-2 border-t border-[#334155]/50 flex justify-between items-center bg-[#0f1115]/30">
+                                <span class="text-xs text-[#94a3b8] flex items-center gap-2 font-medium"><span
+                                        class="w-1.5 h-1.5 bg-[#10b981] rounded-full"></span> Status: Integrado</span>
+                                <span class="mono-detail text-[10px] text-[#475569]">SYS.RDY</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Secao Experiencia -->
         <section id="experiencia" class="section relative">
-            <div class="container max-w-5xl mx-auto">
-                <h2 class="section-title">Experiência Profissional</h2>
-                <div class="experience-list flex flex-col gap-6 md:gap-8">
-                    
-                    <article class="experience-card industrial-card">
-                        <header class="card-header flex flex-col md:flex-row md:items-center justify-between mb-4 pb-4 border-b border-[#334155]/50 gap-2">
-                            <h3 class="role-title text-xl font-bold text-[#e2e8f0]">Suporte e Processos Operacionais</h3>
-                            <span class="period mono-detail text-sm text-[#0ea5e9] bg-[#0ea5e9]/10 px-3 py-1 rounded-sm border border-[#0ea5e9]/20 tracking-wider">Setor de Petróleo e Gás / GLP</span>
-                        </header>
-                        <div class="card-body">
-                            <p class="text-[#94a3b8] leading-relaxed">
-                                Atuação direta com rotinas de faturamento, controle de estoque, logística e documentação técnica. Vivência na operação diária de sistemas ERP (SAP), prestando suporte aos usuários, identificando gargalos operacionais e colaborando na implantação e adaptação de soluções sistêmicas para garantir rastreabilidade e melhoria contínua.
-                            </p>
+            <div class="container max-w-4xl mx-auto">
+                <h2 class="section-title mb-10 reveal"><span class="mono-detail text-sm text-[#475569] mr-2">02
+                        //</span>Experiência Profissional</h2>
+
+                <div class="timeline reveal">
+                    <div class="timeline-line">
+                        <div class="timeline-progress-line" aria-hidden="true"></div>
+                    </div>
+
+                    <!-- EXP-01: Copa Energia - Assist. ADM -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="role-title text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span class="sys-label sys-label-accent">EXP-01</span>
+                                        Assistente Administrativo
+                                    </h3>
+                                    <div
+                                        class="flex items-center gap-2 shrink-0 bg-[#10b981]/10 px-2 py-1 rounded border border-[#10b981]/20">
+                                        <span class="scada-led scada-online led-pulse" aria-hidden="true"></span>
+                                        <span
+                                            class="text-xs font-medium text-[#10b981] uppercase tracking-wider">Interface
+                                            TI & Op</span>
+                                    </div>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3 mb-4">
+                                    <p class="company mono-detail text-[#e2e8f0]">Copa Energia <span
+                                            class="text-[#475569] mx-2">|</span> Março/2023 &mdash; Abril/2024</p>
+                                    <p class="leading-relaxed text-balance">Atuação direta como ponte entre operação,
+                                        sistemas e melhoria contínua. Vivência na operação diária de sistemas ERP (SAP),
+                                        prestando suporte aos usuários operacionais, controle de estoque, faturamento e
+                                        geração de relatórios logísticos.</p>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">SAP /
+                                        ERP</span>
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Melhoria
+                                        Contínua</span>
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Suporte
+                                        Operacional</span>
+                                    <span
+                                        class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Processos</span>
+                                    <span
+                                        class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Relatórios</span>
+                                </div>
+                            </article>
                         </div>
-                    </article>
+                    </div>
+
+                    <!-- EXP-02: Copa Energia - Aux. ADM -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="role-title text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span
+                                            class="sys-label border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">EXP-02</span>
+                                        Auxiliar Administrativo
+                                    </h3>
+                                    <div
+                                        class="flex items-center gap-2 shrink-0 bg-[#f59e0b]/10 px-2 py-1 rounded border border-[#f59e0b]/20">
+                                        <span class="scada-led scada-warn" aria-hidden="true"></span>
+                                        <span class="text-xs font-medium text-[#f59e0b] uppercase tracking-wider">Base
+                                            Operacional</span>
+                                    </div>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3 mb-4">
+                                    <p class="company mono-detail text-[#e2e8f0]">Copa Energia <span
+                                            class="text-[#475569] mx-2">|</span> Junho/2022 &mdash; Março/2023</p>
+                                    <p class="leading-relaxed text-balance">Execução de rotinas administrativas pesadas
+                                        e controle operacional do setor de GLP. Foco em documentos fiscais,
+                                        monitoramento de estoque e suporte integrado às áreas internas da base de
+                                        distribuição.</p>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Rotinas
+                                        Administrativas</span>
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Controle
+                                        Operacional</span>
+                                    <span
+                                        class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Estoque</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- EXP-03: Liquigás - Assist. ADM -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="role-title text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span
+                                            class="sys-label border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">EXP-03</span>
+                                        Assistente Administrativo
+                                    </h3>
+                                    <div
+                                        class="flex items-center gap-2 shrink-0 bg-[#f59e0b]/10 px-2 py-1 rounded border border-[#f59e0b]/20">
+                                        <span class="scada-led scada-warn" aria-hidden="true"></span>
+                                        <span class="text-xs font-medium text-[#f59e0b] uppercase tracking-wider">Base
+                                            Operacional</span>
+                                    </div>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3 mb-4">
+                                    <p class="company mono-detail text-[#e2e8f0]">Liquigás Distribuidora <span
+                                            class="text-[#475569] mx-2">|</span> Setembro/2021 &mdash; Junho/2022</p>
+                                    <p class="leading-relaxed text-balance">Responsável por trâmites fiscais e de
+                                        estoque diários, atuando sob os protocolos do SAP/ERP para assegurar o correto
+                                        andamento da logística e o suporte ininterrupto às operações de GLP.</p>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">SAP /
+                                        ERP</span>
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Processos
+                                        Fiscais</span>
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Suporte
+                                        Logístico</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- EXP-04: Copagaz / Luandre - Faturista -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="role-title text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span
+                                            class="sys-label border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">EXP-04</span>
+                                        Faturista
+                                    </h3>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3 mb-4">
+                                    <p class="company mono-detail text-[#e2e8f0]">Copagaz (Luandre) <span
+                                            class="text-[#475569] mx-2">|</span> Maio/2020 &mdash; Fevereiro/2021</p>
+                                    <p class="leading-relaxed text-balance">Emissão rigorosa e conferência de notas
+                                        fiscais, CTEs e livros fiscais. Atuação fundamental na organização de documentos
+                                        garantindo o fluxo operacional regular da filial.</p>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span
+                                        class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Faturamento</span>
+                                    <span
+                                        class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Documentação</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- EXP-05: Copagaz - Aux. de Faturamento -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="role-title text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span
+                                            class="sys-label border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">EXP-05</span>
+                                        Auxiliar de Faturamento
+                                    </h3>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3 mb-4">
+                                    <p class="company mono-detail text-[#e2e8f0]">Copagaz <span
+                                            class="text-[#475569] mx-2">|</span> Junho/2017 &mdash; Junho/2019</p>
+                                    <p class="leading-relaxed text-balance">Trabalho contínuo em faturamento e emissão
+                                        de notas fiscais, exercendo controle sobre o fluxo documental e prestando o
+                                        suporte logístico necessário para as rotinas fiscais.</p>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span
+                                        class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Faturamento</span>
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Suporte
+                                        Logístico</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- EXP-06: Copagaz - Jovem Aprendiz -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article
+                                class="system-card crosshair-corner p-6 md:p-8 opacity-80 hover:opacity-100 transition-opacity">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="role-title text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span
+                                            class="sys-label border-[#64748b] text-[#64748b] bg-[#64748b]/10">EXP-06</span>
+                                        Jovem Aprendiz em Logística
+                                    </h3>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3 mb-4">
+                                    <p class="company mono-detail text-[#e2e8f0]">Copagaz <span
+                                            class="text-[#475569] mx-2">|</span> Dezembro/2016 &mdash; Maio/2017</p>
+                                    <p class="leading-relaxed text-balance">Base inicial no mercado industrial com foco
+                                        em logística. Aprendizado sobre organização documental, apoio operacional e
+                                        funcionamento dos processos internos em ambientes de larga escala.</p>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span
+                                        class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Logística</span>
+                                    <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Organização
+                                        Documental</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
 
                 </div>
             </div>
         </section>
 
         <!-- Secao Competencias -->
-        <section id="competencias" class="section relative bg-[#0f1115]">
+        <section id="competencias" class="section relative">
             <div class="container max-w-5xl mx-auto">
-                <h2 class="section-title mb-10">Competências Técnicas</h2>
-                
-                <div class="skills-grid grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-                    <div class="skill-group industrial-card flex flex-col h-full">
-                        <h3 class="group-title text-lg font-bold text-[#e2e8f0] mb-6 pb-2 border-b border-[#334155]/50 flex items-center gap-2">
-                            <span class="w-2 h-2 bg-[#0ea5e9] rounded-sm"></span>
-                            Fundamentos Sólidos
-                        </h3>
-                        <ul class="skill-list flex flex-col gap-2">
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">01</span> Lógica de Programação
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">02</span> HTML Semântico, CSS & JavaScript
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">03</span> Git & GitHub
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">04</span> Excel & SAP/ERP
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">05</span> Levantamento de Requisitos
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">06</span> Documentação Técnica & Suporte
-                            </li>
-                        </ul>
+                <h2 class="section-title mb-10 reveal"><span class="mono-detail text-sm text-[#475569] mr-2">03
+                        //</span>Competências Técnicas</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 reveal">
+
+                    <!-- 1. Core Desenvolvimento -->
+                    <div class="system-card crosshair-corner flex flex-col p-6 h-full">
+                        <header
+                            class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 pb-4 border-b border-[#334155]/50 gap-3">
+                            <h3 class="group-title text-lg font-bold text-[#e2e8f0] flex items-center gap-3">
+                                <span class="sys-label sys-label-accent">SKILL-CORE</span>
+                                Core Dev
+                            </h3>
+                            <span class="scada-led scada-online led-pulse shrink-0" aria-hidden="true"
+                                title="Domínio Sólido"></span>
+                        </header>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">HTML Semântico</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">CSS</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">JavaScript</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Git</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">GitHub</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">VS Code</span>
+                        </div>
                     </div>
 
-                    <div class="skill-group industrial-card flex flex-col h-full">
-                        <h3 class="group-title text-lg font-bold text-[#e2e8f0] mb-6 pb-2 border-b border-[#334155]/50 flex items-center gap-2">
-                            <span class="w-2 h-2 bg-[#10b981] rounded-sm"></span>
-                            Contato Prático & Aprendizado Contínuo
-                        </h3>
-                        <ul class="skill-list flex flex-col gap-2">
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">01</span> Ecossistema React (Next.js, TypeScript)
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">02</span> Bancos de Dados (Prisma, Supabase)
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">03</span> Integração de APIs (ex: OpenAI API)
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">04</span> Controladores Lógicos Programáveis (CLP)
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">05</span> Sistemas Supervisórios & Instrumentação
-                            </li>
-                            <li class="flex items-center gap-3 text-[#94a3b8] hover:text-[#e2e8f0] transition-colors p-2 rounded-md hover:bg-[#1e2128]/50">
-                                <span class="mono-detail text-xs text-[#475569]">06</span> Fundamentos de C e Java
-                            </li>
-                        </ul>
+                    <!-- 2. Sistemas, Processos e Operação -->
+                    <div class="system-card crosshair-corner flex flex-col p-6 h-full">
+                        <header
+                            class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 pb-4 border-b border-[#334155]/50 gap-3">
+                            <h3 class="group-title text-lg font-bold text-[#e2e8f0] flex items-center gap-3">
+                                <span class="sys-label sys-label-accent">SKILL-SYS</span>
+                                Sistemas e Operação
+                            </h3>
+                            <span class="scada-led scada-online led-pulse shrink-0" aria-hidden="true"
+                                title="Domínio Sólido"></span>
+                        </header>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">SAP/ERP</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Excel</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Faturamento</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Estoque</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Logística</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Doc. técnica</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Requisitos</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Suporte a
+                                usuários</span>
+                        </div>
                     </div>
+
+                    <!-- 3. Automação Industrial -->
+                    <div class="system-card crosshair-corner flex flex-col p-6 h-full">
+                        <header
+                            class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 pb-4 border-b border-[#334155]/50 gap-3">
+                            <h3 class="group-title text-lg font-bold text-[#e2e8f0] flex items-center gap-3">
+                                <span
+                                    class="sys-label border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">SKILL-AUTO</span>
+                                Automação Industrial
+                            </h3>
+                            <span class="scada-led scada-warn shrink-0" aria-hidden="true" title="Em Evolução"></span>
+                        </header>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Fundamentos de
+                                automação</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">CLP</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Instrumentação</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Sistemas
+                                supervisórios</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Processos
+                                industriais</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Leitura
+                                técnica</span>
+                        </div>
+                    </div>
+
+                    <!-- 4. Em evolução / Contato prático -->
+                    <div
+                        class="system-card crosshair-corner flex flex-col p-6 h-full opacity-90 hover:opacity-100 transition-opacity">
+                        <header
+                            class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 pb-4 border-b border-[#334155]/50 gap-3">
+                            <h3 class="group-title text-lg font-bold text-[#e2e8f0] flex items-center gap-3">
+                                <span class="sys-label border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">SKILL-LAB</span>
+                                Em evolução / LAB
+                            </h3>
+                            <span class="scada-led scada-warn shrink-0" aria-hidden="true" title="Em Evolução"></span>
+                        </header>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">React /
+                                Next.js</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">TypeScript</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Prisma</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Supabase</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">OpenAI API</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">C</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Java</span>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </section>
 
         <!-- Secao Projetos -->
-        <section id="projetos" class="section relative bg-[#16181d]/30 border-y border-[#334155]/50">
+        <section id="projetos" class="section relative border-y border-[#334155]/30">
             <div class="container max-w-7xl mx-auto">
-                <h2 class="section-title mb-10">Projetos</h2>
-                
-                <div class="projects-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-                    <!-- Projeto 1 -->
-                    <article class="project-card industrial-card flex flex-col h-full border-t-2 border-t-[#0ea5e9] hover:-translate-y-1 transition-transform relative overflow-hidden group">
-                        <div class="absolute top-0 right-0 w-16 h-16 bg-[#0ea5e9]/5 rounded-bl-full transition-transform group-hover:scale-110" aria-hidden="true"></div>
-                        <h3 class="project-title text-xl font-bold text-[#e2e8f0] mb-4 flex items-center gap-2">
-                            <span class="w-2 h-2 rounded-full bg-[#0ea5e9]" aria-hidden="true"></span>
-                            SimmulaQuiz
-                        </h3>
-                        <p class="project-desc text-[#94a3b8] leading-relaxed text-sm flex-grow">
-                            Projeto pessoal idealizado, prototipado e conduzido com apoio intensivo de IA. O foco foi exercitar a visão de produto, organização de requisitos e ter contato prático com tecnologias modernas (Next.js, TypeScript, Prisma, OpenAI API). Uma excelente oportunidade de aprendizado sobre documentação, testes de sistema, deploy e ciclo de melhoria incremental.
-                        </p>
+                <h2 class="section-title mb-10 reveal"><span class="mono-detail text-sm text-[#475569] mr-2">04
+                        //</span>Projetos</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 reveal">
+                    <!-- Projeto 1: SimmulaQuiz -->
+                    <article
+                        class="system-card crosshair-corner flex flex-col p-6 md:p-8 h-full border-t-2 border-t-[#10b981]">
+                        <header class="flex flex-col sm:flex-row sm:items-start justify-between mb-4 gap-3">
+                            <div>
+                                <h3
+                                    class="project-title text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3 mb-2">
+                                    <span class="sys-label sys-label-accent">PRJ-01</span>
+                                    SimmulaQuiz
+                                </h3>
+                                <span class="mono-detail text-xs text-[#94a3b8] uppercase tracking-wider">Plataforma de
+                                    simulados técnicos</span>
+                            </div>
+                            <span class="scada-led scada-online led-pulse shrink-0" aria-hidden="true"
+                                title="Projeto Ativo"></span>
+                        </header>
+
+                        <div class="text-[#94a3b8] text-sm leading-relaxed text-balance grow mb-6 space-y-3">
+                            <p>Projeto pessoal idealizado, prototipado e conduzido com apoio intensivo de ferramentas de
+                                IA, com foco em simulados personalizados, análise de desempenho, gamificação, métricas,
+                                caderno de erros e banco de questões.</p>
+                            <p class="text-[#cbd5e1] border-l-2 border-[#10b981] pl-3 py-1 bg-[#1e2128]/30">
+                                <span class="block text-xs font-bold text-[#475569] uppercase mb-1">Foco de
+                                    Aprendizado</span>
+                                Visão de produto, organização de requisitos, prototipação, testes de sistema e deploy
+                                incremental.
+                            </p>
+                        </div>
+
+                        <div class="mt-auto space-y-6">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">Next.js</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">React</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">TypeScript</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">Tailwind CSS</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">Prisma</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">Supabase</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">Zod</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">Jest</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">OpenAI API</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">Vercel</span>
+                            </div>
+                            <div class="flex flex-wrap gap-3 pt-4 border-t border-[#334155]/50">
+                                <a href="https://simmulaquiz.com.br" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-primary text-sm px-4 py-2 grow sm:grow-0 text-center">Ver no site</a>
+                                <a href="https://github.com/pedrohmbernardes/simmulaquiz" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-secondary text-sm px-4 py-2 grow sm:grow-0 text-center flex items-center justify-center gap-2">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path fill-rule="evenodd"
+                                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                            clip-rule="evenodd"></path>
+                                    </svg>
+                                    Ver no GitHub
+                                </a>
+                            </div>
+                        </div>
                     </article>
 
-                    <!-- Projeto 2 -->
-                    <article class="project-card industrial-card flex flex-col h-full border-t-2 border-t-[#10b981] hover:-translate-y-1 transition-transform relative overflow-hidden group">
-                        <div class="absolute top-0 right-0 w-16 h-16 bg-[#10b981]/5 rounded-bl-full transition-transform group-hover:scale-110" aria-hidden="true"></div>
-                        <h3 class="project-title text-xl font-bold text-[#e2e8f0] mb-4 flex items-center gap-2">
-                            <span class="w-2 h-2 rounded-full bg-[#10b981]" aria-hidden="true"></span>
-                            BarberCria
-                        </h3>
-                        <p class="project-desc text-[#94a3b8] leading-relaxed text-sm flex-grow">
-                            Desenvolvimento web focado em fundamentos. Utilização de HTML semântico, CSS organizado para layouts responsivos e JavaScript puro para validação de formulários, controle de fluxo e manipulação da interface, demonstrando forte base em lógica e boas práticas de organização de arquivos.
-                        </p>
-                    </article>
+                    <!-- Projeto 2: BarberCria -->
+                    <article
+                        class="system-card crosshair-corner flex flex-col p-6 md:p-8 h-full border-t-2 border-t-[#0ea5e9]">
+                        <header class="flex flex-col sm:flex-row sm:items-start justify-between mb-4 gap-3">
+                            <div>
+                                <h3
+                                    class="project-title text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3 mb-2">
+                                    <span
+                                        class="sys-label sys-label-accent border-[#0ea5e9] text-[#0ea5e9] bg-[#0ea5e9]/10">PRJ-02</span>
+                                    BarberCria
+                                </h3>
+                                <span class="mono-detail text-xs text-[#94a3b8] uppercase tracking-wider">Site
+                                    institucional</span>
+                            </div>
+                            <span class="scada-led scada-online shrink-0" aria-hidden="true"
+                                title="Projeto Ativo"></span>
+                        </header>
 
-                    <!-- Projeto 3 -->
-                    <article class="project-card industrial-card flex flex-col h-full border-t-2 border-t-[#f59e0b] hover:-translate-y-1 transition-transform relative overflow-hidden group">
-                        <div class="absolute top-0 right-0 w-16 h-16 bg-[#f59e0b]/5 rounded-bl-full transition-transform group-hover:scale-110" aria-hidden="true"></div>
-                        <h3 class="project-title text-xl font-bold text-[#e2e8f0] mb-4 flex items-center gap-2">
-                            <span class="w-2 h-2 rounded-full bg-[#f59e0b]" aria-hidden="true"></span>
-                            Projetos Base em C
-                        </h3>
-                        <p class="project-desc text-[#94a3b8] leading-relaxed text-sm flex-grow">
-                            Criação de soluções como uma calculadora estruturada e uma máquina emissora de fichas em C. Projetos focados em consolidar a lógica de programação através do uso intensivo de condicionais, laços de repetição, funções e estruturação algorítmica.
-                        </p>
+                        <div class="text-[#94a3b8] text-sm leading-relaxed text-balance grow mb-6 space-y-3">
+                            <p>Site institucional web desenvolvido com múltiplas páginas, menu fixo, estrutura modular e
+                                validação de formulário com foco em organização visual.</p>
+                            <p class="text-[#cbd5e1] border-l-2 border-[#0ea5e9] pl-3 py-1 bg-[#1e2128]/30">
+                                <span class="block text-xs font-bold text-[#475569] uppercase mb-1">Foco de
+                                    Aprendizado</span>
+                                Fundamentos de layout responsivo e uso de Vanilla JavaScript para controle da interface
+                                sem frameworks complexos.
+                            </p>
+                        </div>
+
+                        <div class="mt-auto space-y-6">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">HTML</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">CSS</span>
+                                <span class="tech-chip px-2 py-1 text-xs font-medium text-[#e2e8f0]">JavaScript</span>
+                            </div>
+                            <div class="flex flex-wrap gap-3 pt-4 border-t border-[#334155]/50">
+                                <a href="https://website-empresa-barbercria-trabalho.vercel.app/" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-primary text-sm px-4 py-2 grow sm:grow-0 text-center">Ver no site</a>
+                                <a href="https://github.com/pedrohmbernardes/website-empresa-barbercria-trabalhoa4-frontend" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-secondary text-sm px-4 py-2 grow sm:grow-0 text-center flex items-center justify-center gap-2">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Ver no GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Projeto 3: Projetos de Base e Estudos (Full Width Row) -->
+                <div class="mt-6 md:mt-8 reveal">
+                    <article class="system-card crosshair-corner flex flex-col p-6 md:p-8 h-full border-t-2 border-t-[#f59e0b]">
+                        <header class="flex flex-col sm:flex-row sm:items-start justify-between mb-6 gap-3 border-b border-[#334155]/50 pb-4">
+                            <div>
+                                <h3 class="project-title text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3 mb-2">
+                                    <span class="sys-label sys-label-accent border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">PRJ-03</span>
+                                    Projetos de Base e Estudos
+                                </h3>
+                                <span class="mono-detail text-xs text-[#94a3b8] uppercase tracking-wider">Fundamentos, Lógica e Mini-Projetos</span>
+                            </div>
+                            <span class="scada-led scada-warn shrink-0" aria-hidden="true" title="Aprendizado / Base"></span>
+                        </header>
+
+                        <div class="text-[#94a3b8] text-sm leading-relaxed text-balance grow mb-8 space-y-3 max-w-4xl">
+                            <p>Sistemas base em C (calculadoras, notas), interfaces web e mini-projetos interativos construídos durante formações. Atuam como repositório prático para consolidação de aprendizado.</p>
+                            <p class="text-[#cbd5e1] border-l-2 border-[#f59e0b] pl-3 py-1 bg-[#1e2128]/30">
+                                <span class="block text-xs font-bold text-[#475569] uppercase mb-1">Foco de Aprendizado</span>
+                                Lógica de programação estruturada, fundamentos de algoritmos, Vanilla JavaScript, DOM e responsividade HTML/CSS.
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                            <!-- Item 1: Jogo do Número Secreto -->
+                            <div class="bg-[#0f1115] border border-[#334155]/50 p-4 rounded flex flex-col gap-4 group hover:border-[#f59e0b]/50 transition-colors">
+                                <h4 class="text-sm font-bold text-[#e2e8f0] leading-tight">Jogo do Número Secreto</h4>
+                                <div class="mt-auto flex flex-col gap-2">
+                                    <a href="https://jogo-do-numero-secreto-beta-sooty.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary py-2 px-3 text-xs w-full justify-center">Ver no site</a>
+                                    <a href="https://github.com/pedrohmbernardes/jogo-do-numero-secreto-ONE-Alura" target="_blank" rel="noopener noreferrer" class="btn btn-secondary py-2 px-3 text-xs w-full justify-center flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <!-- Item 2: Website Pessoal -->
+                            <div class="bg-[#0f1115] border border-[#334155]/50 p-4 rounded flex flex-col gap-4 group hover:border-[#f59e0b]/50 transition-colors">
+                                <h4 class="text-sm font-bold text-[#e2e8f0] leading-tight">Website Pessoal (v1)</h4>
+                                <div class="mt-auto flex flex-col gap-2">
+                                    <a href="https://website-pessoal-pedro-bernardes.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary py-2 px-3 text-xs w-full justify-center">Ver no site</a>
+                                    <a href="https://github.com/pedrohmbernardes/website-pessoal-trabalhoa4-frontend2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary py-2 px-3 text-xs w-full justify-center flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Item 3: Amigo Secreto -->
+                            <div class="bg-[#0f1115] border border-[#334155]/50 p-4 rounded flex flex-col gap-4 group hover:border-[#f59e0b]/50 transition-colors">
+                                <h4 class="text-sm font-bold text-[#e2e8f0] leading-tight">Amigo Secreto Alura</h4>
+                                <div class="mt-auto flex flex-col gap-2">
+                                    <a href="https://challenge-amigo-secreto-alura-one-five.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary py-2 px-3 text-xs w-full justify-center">Ver no site</a>
+                                    <a href="https://github.com/pedrohmbernardes/challenge-amigo-secreto-ALURA-ONE" target="_blank" rel="noopener noreferrer" class="btn btn-secondary py-2 px-3 text-xs w-full justify-center flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <!-- Item 4: Clone Netflix -->
+                            <div class="bg-[#0f1115] border border-[#334155]/50 p-4 rounded flex flex-col gap-4 group hover:border-[#f59e0b]/50 transition-colors">
+                                <h4 class="text-sm font-bold text-[#e2e8f0] leading-tight">Tela Login Clone Netflix</h4>
+                                <div class="mt-auto flex flex-col gap-2">
+                                    <a href="https://github.com/pedrohmbernardes/tela-login-clone-netflix" target="_blank" rel="noopener noreferrer" class="btn btn-secondary py-2 px-3 text-xs w-full justify-center flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Item 5: Maquina Emissora -->
+                            <div class="bg-[#0f1115] border border-[#334155]/50 p-4 rounded flex flex-col gap-4 group hover:border-[#f59e0b]/50 transition-colors">
+                                <h4 class="text-sm font-bold text-[#e2e8f0] leading-tight">Máquina Emissora de Fichas em C</h4>
+                                <div class="mt-auto flex flex-col gap-2">
+                                    <a href="https://github.com/pedrohmbernardes/MaquinaEmissoraDeFichasEmC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary py-2 px-3 text-xs w-full justify-center flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Item 6: Simulador Notas -->
+                            <div class="bg-[#0f1115] border border-[#334155]/50 p-4 rounded flex flex-col gap-4 group hover:border-[#f59e0b]/50 transition-colors">
+                                <h4 class="text-sm font-bold text-[#e2e8f0] leading-tight">Simulador de Notas de Turmas</h4>
+                                <div class="mt-auto flex flex-col gap-2">
+                                    <a href="https://github.com/pedrohmbernardes/Simulador-de-Notas-de-Turmas" target="_blank" rel="noopener noreferrer" class="btn btn-secondary py-2 px-3 text-xs w-full justify-center flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Item 7: Calculadora em C -->
+                            <div class="bg-[#0f1115] border border-[#334155]/50 p-4 rounded flex flex-col gap-4 group hover:border-[#f59e0b]/50 transition-colors">
+                                <h4 class="text-sm font-bold text-[#e2e8f0] leading-tight">Calculadora Básica Funcional em C</h4>
+                                <div class="mt-auto flex flex-col gap-2">
+                                    <a href="https://github.com/pedrohmbernardes/CalculadoraBasicaFuncionalEmC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary py-2 px-3 text-xs w-full justify-center flex items-center gap-1.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
                     </article>
                 </div>
             </div>
         </section>
 
         <!-- Secao Formacao -->
-        <section id="formacao" class="section bg-[#16181d]/30 border-t border-[#334155]/50">
-            <div class="container max-w-5xl mx-auto">
-                <h2 class="section-title mb-10">Formação Acadêmica</h2>
-                <div class="education-list grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
-                    <article class="education-card industrial-card relative pl-6">
-                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-[#0ea5e9] rounded-l-md" aria-hidden="true"></div>
-                        <h3 class="course-name text-lg font-bold text-[#e2e8f0] mb-2">Análise e Desenvolvimento de Sistemas</h3>
-                        <p class="institution mono-detail text-sm text-[#94a3b8]">Universidade Veiga de Almeida <span class="text-[#f59e0b] ml-1">&mdash; Em andamento</span></p>
-                    </article>
+        <section id="formacao" class="section relative border-t border-[#334155]/30">
+            <div class="container max-w-4xl mx-auto">
+                <h2 class="section-title mb-10 reveal"><span class="mono-detail text-sm text-[#475569] mr-2">05
+                        //</span>Formação Acadêmica</h2>
 
-                    <article class="education-card industrial-card relative pl-6">
-                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-[#10b981] rounded-l-md" aria-hidden="true"></div>
-                        <h3 class="course-name text-lg font-bold text-[#e2e8f0] mb-2">Técnico em Automação Industrial</h3>
-                        <p class="institution mono-detail text-sm text-[#94a3b8]">SENAI <span class="text-[#f59e0b] ml-1">&mdash; Em andamento</span></p>
-                    </article>
+                <div class="timeline reveal">
+                    <div class="timeline-line">
+                        <div class="timeline-progress-line" aria-hidden="true"></div>
+                    </div>
+
+                    <!-- Item 1: ADS -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="course-name text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span class="sys-label sys-label-accent">EDU-01</span>
+                                        Análise e Desenvolvimento de Sistemas
+                                    </h3>
+                                    <div
+                                        class="flex items-center gap-2 shrink-0 bg-[#10b981]/10 px-2 py-1 rounded border border-[#10b981]/20">
+                                        <span class="scada-led scada-online led-pulse" aria-hidden="true"></span>
+                                        <span class="text-xs font-medium text-[#10b981] uppercase tracking-wider">Em
+                                            andamento</span>
+                                    </div>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3">
+                                    <p class="institution mono-detail text-[#e2e8f0]">Universidade Veiga de Almeida
+                                        <span class="text-[#475569] mx-2">|</span> Março/2025 &mdash; Dezembro/2027
+                                    </p>
+                                    <p class="leading-relaxed text-balance">Formação principal para transição
+                                        estruturada para TI, desenvolvimento de sistemas, lógica de programação,
+                                        engenharia de software e construção de soluções digitais.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Automação -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="course-name text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span
+                                            class="sys-label sys-label-accent border-[#10b981] text-[#10b981] bg-[#10b981]/10">EDU-02</span>
+                                        Técnico em Automação Industrial
+                                    </h3>
+                                    <div
+                                        class="flex items-center gap-2 shrink-0 bg-[#10b981]/10 px-2 py-1 rounded border border-[#10b981]/20">
+                                        <span class="scada-led scada-online led-pulse" aria-hidden="true"></span>
+                                        <span class="text-xs font-medium text-[#10b981] uppercase tracking-wider">Em
+                                            andamento</span>
+                                    </div>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-3">
+                                    <p class="institution mono-detail text-[#e2e8f0]">SENAI <span
+                                            class="text-[#475569] mx-2">|</span> Início: Agosto/2025</p>
+                                    <p class="leading-relaxed text-balance">Formação técnica complementar voltada a
+                                        automação industrial, processos, instrumentação, CLP e integração entre operação
+                                        e tecnologia.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Certificações -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <article class="system-card crosshair-corner p-6 md:p-8">
+                                <header class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-3">
+                                    <h3
+                                        class="course-name text-lg md:text-xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3">
+                                        <span
+                                            class="sys-label sys-label-accent border-[#f59e0b] text-[#f59e0b] bg-[#f59e0b]/10">CERT-01</span>
+                                        Cursos e Certificações
+                                    </h3>
+                                    <div
+                                        class="flex items-center gap-2 shrink-0 bg-[#f59e0b]/10 px-2 py-1 rounded border border-[#f59e0b]/20">
+                                        <span class="scada-led scada-warn" aria-hidden="true"></span>
+                                        <span
+                                            class="text-xs font-medium text-[#f59e0b] uppercase tracking-wider">Complementares</span>
+                                    </div>
+                                </header>
+                                <div class="text-[#94a3b8] text-sm md:text-base space-y-4">
+                                    <p class="leading-relaxed text-balance mb-4">Cursos usados como base complementar
+                                        para fortalecer programação, versionamento, suporte, produtividade e fundamentos
+                                        técnicos.</p>
+
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Git &
+                                            GitHub</span>
+                                        <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">HTML /
+                                            CSS</span>
+                                        <span
+                                            class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">JavaScript</span>
+                                        <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">IA
+                                            Generativa</span>
+                                        <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Dev
+                                            Pessoal / ONE</span>
+                                        <span
+                                            class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Eletricista
+                                            / SENAI</span>
+                                        <span class="tech-chip px-3 py-1.5 text-xs font-medium text-[#e2e8f0]">Analista
+                                            de Suporte</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
 
                 </div>
             </div>
@@ -253,23 +1069,139 @@
         <!-- Secao Contato -->
         <section id="contato" class="section relative">
             <div class="container max-w-4xl mx-auto">
-                <div class="industrial-card text-center p-8 md:p-12 relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0ea5e9] via-[#10b981] to-[#0ea5e9] opacity-70 group-hover:opacity-100 transition-opacity"></div>
-                    <h2 class="section-title !border-l-0 !pl-0 mb-4 inline-block">Contato</h2>
-                    <p class="contact-text text-[#94a3b8] text-lg mb-8">Aberto a oportunidades em:</p>
-                    
-                    <ul class="opportunities-list flex flex-wrap justify-center gap-3 mb-10">
-                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">Estágio em TI/Desenvolvimento</li>
-                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">Estágio em Automação Industrial</li>
-                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">Suporte/Implantação de Sistemas</li>
-                        <li class="bg-[#1e2128] text-[#e2e8f0] text-sm px-4 py-2 rounded-md border border-[#334155]/60 hover:border-[#0ea5e9]/50 transition-colors shadow-sm">ERP/SAP e processos industriais</li>
-                    </ul>
-                    
-                    <ul class="contact-links flex flex-col sm:flex-row justify-center gap-4">
-                        <li class="w-full sm:w-auto"><a href="mailto:trab.pedro@gmail.com" class="btn btn-primary w-full flex justify-center">E-mail</a></li>
-                        <li class="w-full sm:w-auto"><a href="https://www.linkedin.com/in/pedrohmbernardes/" target="_blank" rel="noopener noreferrer" class="btn btn-outline w-full flex justify-center">LinkedIn</a></li>
-                        <li class="w-full sm:w-auto"><a href="https://github.com/pedrohmbernardes" target="_blank" rel="noopener noreferrer" class="btn btn-outline w-full flex justify-center">GitHub</a></li>
-                    </ul>
+                <div class="system-card crosshair-corner p-8 md:p-12 relative overflow-hidden group">
+                    <!-- Status Header com Profile Card -->
+                    <header
+                        class="flex flex-col md:flex-row md:items-start justify-between mb-8 pb-4 border-b border-[#334155]/50 gap-6">
+                        <div class="grow">
+                            <h2
+                                class="text-2xl md:text-3xl font-bold text-[#e2e8f0] flex flex-wrap items-center gap-3 mb-2">
+                                <span class="sys-label sys-label-accent text-sm">COMMS-READY</span>
+                                Conexão & Networking
+                            </h2>
+                            <p class="text-[#94a3b8] leading-relaxed max-w-2xl mt-4">
+                                Aberto a conexões com recrutadores, supervisores e profissionais da área técnica. Busco
+                                oportunidades onde eu possa unir minha base operacional com o desenvolvimento de
+                                tecnologia aplicada.
+                            </p>
+                        </div>
+
+                        <!-- Contact Profile Card -->
+                        <div
+                            class="flex flex-col sm:flex-row md:flex-col items-center sm:items-start md:items-end gap-4 shrink-0">
+                            <div
+                                class="profile-frame relative w-24 h-24 sm:w-28 sm:h-28 rounded-sm overflow-hidden bg-[#0f1115] shrink-0 border border-[#334155]/50 group/contact-img">
+                                <div class="absolute inset-0 industrial-grid-bg opacity-30"></div>
+                                <img src="assets/pedrobernardes-profile.png" alt="Foto profissional de Pedro Bernardes"
+                                    loading="lazy" decoding="async"
+                                    class="w-full h-full object-cover object-top relative z-10 opacity-90 transition-opacity duration-300 group-hover/contact-img:opacity-100">
+                                <div class="profile-scanner absolute inset-x-0 top-0 h-8 bg-linear-to-b from-transparent to-[rgba(14,165,233,0.15)] border-b border-[#0ea5e9]/40 opacity-0 pointer-events-none z-20"
+                                    aria-hidden="true"></div>
+                            </div>
+                            <div
+                                class="flex items-center gap-2 bg-[#10b981]/10 px-3 py-1.5 rounded border border-[#10b981]/20 h-fit">
+                                <span class="scada-led scada-online led-pulse shrink-0" aria-hidden="true"></span>
+                                <span class="text-xs font-bold text-[#10b981] uppercase tracking-wider">Status:
+                                    Disponível</span>
+                            </div>
+                        </div>
+                    </header>
+
+                    <!-- Áreas de Interesse (Tech Chips) -->
+                    <div class="mb-10">
+                        <h3 class="mono-detail text-sm text-[#64748b] mb-4 uppercase tracking-wider">Foco Atual / Áreas
+                            de Interesse:</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Estágio em TI /
+                                Desenvolvimento</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Estágio em Automação
+                                Industrial</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">Suporte / Implantação
+                                de Sistemas</span>
+                            <span class="tech-chip px-3 py-1.5 text-sm font-medium text-[#e2e8f0]">ERP/SAP aplicado a
+                                processos</span>
+                        </div>
+                    </div>
+
+                    <!-- CTAs -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 border-t border-[#334155]/50 pt-8">
+                        <a href="curriculo/PedroHenriqueDeMouraBernardes.pdf" target="_blank" rel="noopener noreferrer"
+                            class="system-card hover:border-[#10b981]/50 transition-colors flex items-center gap-4 p-4 group">
+                            <div
+                                class="w-10 h-10 rounded bg-[#1e2128] border border-[#334155]/50 flex items-center justify-center text-[#94a3b8] group-hover:text-[#10b981] group-hover:border-[#10b981]/50 transition-colors shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div class="text-left overflow-hidden">
+                                <span
+                                    class="block text-sm font-bold text-[#e2e8f0] group-hover:text-[#10b981] transition-colors truncate">Ver
+                                    Currículo</span>
+                                <span class="block text-xs text-[#64748b] font-mono tracking-wide truncate">Versão em
+                                    PDF</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:trab.pedro@gmail.com"
+                            class="system-card hover:border-[#0ea5e9]/50 transition-colors flex items-center gap-4 p-4 group">
+                            <div
+                                class="w-10 h-10 rounded bg-[#1e2128] border border-[#334155]/50 flex items-center justify-center text-[#94a3b8] group-hover:text-[#0ea5e9] group-hover:border-[#0ea5e9]/50 transition-colors shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div class="text-left overflow-hidden">
+                                <span
+                                    class="block text-sm font-bold text-[#e2e8f0] group-hover:text-[#0ea5e9] transition-colors truncate">Enviar
+                                    E-mail</span>
+                                <span
+                                    class="block text-xs text-[#64748b] font-mono tracking-wide truncate">trab.pedro@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/pedrohmbernardes/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="system-card hover:border-[#8b5cf6]/50 transition-colors flex items-center gap-4 p-4 group">
+                            <div
+                                class="w-10 h-10 rounded bg-[#1e2128] border border-[#334155]/50 flex items-center justify-center text-[#94a3b8] group-hover:text-[#8b5cf6] group-hover:border-[#8b5cf6]/50 transition-colors shrink-0">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                </svg>
+                            </div>
+                            <div class="text-left overflow-hidden">
+                                <span
+                                    class="block text-sm font-bold text-[#e2e8f0] group-hover:text-[#8b5cf6] transition-colors truncate">LinkedIn</span>
+                                <span
+                                    class="block text-xs text-[#64748b] font-mono tracking-wide truncate">/in/pedrohmbernardes</span>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/pedrohmbernardes" target="_blank" rel="noopener noreferrer"
+                            class="system-card hover:border-[#f59e0b]/50 transition-colors flex items-center gap-4 p-4 group">
+                            <div
+                                class="w-10 h-10 rounded bg-[#1e2128] border border-[#334155]/50 flex items-center justify-center text-[#94a3b8] group-hover:text-[#f59e0b] group-hover:border-[#f59e0b]/50 transition-colors shrink-0">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                        clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div class="text-left overflow-hidden">
+                                <span
+                                    class="block text-sm font-bold text-[#e2e8f0] group-hover:text-[#f59e0b] transition-colors truncate">GitHub</span>
+                                <span
+                                    class="block text-xs text-[#64748b] font-mono tracking-wide truncate">github.com/pedrohmbernardes</span>
+                            </div>
+                        </a>
+
+                    </div>
                 </div>
             </div>
         </section>
@@ -277,12 +1209,41 @@
     </main>
 
     <!-- Rodape -->
-    <footer class="footer bg-[#0f1115] border-t border-[#334155]/30 py-8 mt-12">
-        <div class="container max-w-5xl mx-auto flex flex-col items-center justify-center text-center gap-2">
-            <p class="text-[#64748b] text-sm">&copy; 2026 Pedro Bernardes. Todos os direitos reservados.</p>
-            <p class="footer-tagline mono-detail text-[#475569] text-xs uppercase tracking-wider">Construído com fundamentos sólidos e foco em processos.</p>
+    <footer class="footer relative border-t border-[#334155]/30 py-10 mt-12">
+        <div class="container max-w-4xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+                <div class="flex flex-col items-center md:items-start gap-2 text-center md:text-left">
+                    <div class="flex items-center gap-3">
+                        <span class="sys-label border-[#475569] text-[#475569] bg-[#475569]/10">SYS-END</span>
+                        <span class="text-[#e2e8f0] font-bold tracking-wide">&copy; 2026 Pedro Bernardes.</span>
+                    </div>
+                    <p class="mono-detail text-xs text-[#64748b] uppercase tracking-wider">
+                        TI, Automação Industrial, SAP/ERP e Processos
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-2 bg-[#1e2128]/50 px-3 py-1.5 rounded border border-[#334155]/50">
+                    <span class="scada-led scada-online led-pulse shrink-0" aria-hidden="true"></span>
+                    <span class="mono-detail text-xs text-[#94a3b8] uppercase tracking-wider">Interface Online</span>
+                </div>
+
+            </div>
         </div>
     </footer>
 
+    <!-- Botão Voltar ao Topo (SCADA Up-Link) -->
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 md:bottom-10 md:right-10 z-50 p-3 rounded-md bg-[#16181d] border border-[#334155] text-[#0ea5e9] opacity-0 translate-y-10 pointer-events-none transition-all duration-300 shadow-[0_0_15px_rgba(14,165,233,0.15)] hover:border-[#0ea5e9] hover:bg-[#1e2128] hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(14,165,233,0.3)] focus:outline-none focus:ring-2 focus:ring-[#0ea5e9] flex flex-col items-center justify-center gap-1 group"
+        aria-label="Voltar ao topo">
+        <svg class="w-5 h-5 text-[#0ea5e9] group-hover:-translate-y-1 transition-transform duration-300" fill="none"
+            stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+        <span
+            class="text-[8px] font-mono tracking-widest uppercase text-[#94a3b8] group-hover:text-[#0ea5e9] transition-colors">Up-Link</span>
+    </button>
+
 </body>
+
 </html>

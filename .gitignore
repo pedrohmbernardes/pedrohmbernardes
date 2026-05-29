@@ -1,6 +1,7 @@
 # Dependências do Node
 node_modules/
 .agent/
+.vscode/
 
 # Arquivos de log do npm
 npm-debug.log
