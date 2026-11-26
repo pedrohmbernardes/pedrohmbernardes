@@ -1,7 +1,7 @@
 ---
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0033cc,100:00e5ff&height=200&section=header&text=Pedro%20Henrique%20de%20Moura%20Bernardes&fontSize=38&fontAlignY=38&fontColor=f0f9ff&desc=Análise%20e%20Desenvolvimento%20de%20Sistemas%20%7C%20Automação%20Industrial%20%7C%20PCP&descAlignY=58&descSize=16&descColor=bae6fd](https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0033cc,100:00e5ff&height=200&section=header&text=Pedro%20Henrique%20de%20Moura%20Bernardes&fontSize=38&fontAlignY=38&fontColor=f0f9ff&desc=Análise%20e%20Desenvolvimento%20de%20Sistemas%20%7C%20Automação%20Industrial%20%7C%20PCP&descAlignY=58&descSize=16&descColor=bae6fd)" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0013cc,100:00e5ff&height=280&section=header&text=Pedro%20Henrique%20de%20Moura%20Bernardes&fontSize=38&fontAlignY=38&fontColor=f0f9ff&desc=PCP%20%7C%20Automa%C3%A7%C3%A3o%20Industrial%20%7C%20An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas&descAlignY=58&descSize=16&descColor=bae6fd" alt="header" />
 
 </div>
 ---
@@ -10,7 +10,7 @@
 
 **Profissional com sólida base industrial e operacional**, com experiência real em processos industriais, sistemas corporativos e SAP/ERP. Atualmente cursando **Análise e Desenvolvimento de Sistemas** (UVA), **Técnico em Automação Industrial** (SENAI-RJ) e **Técnico em Planejamento e Controle da Produção — PCP** (SENAI-RJ), buscando unir minha vivência operacional ao planejamento, automação e tecnologia.
 
-> 🎯 Meu diferencial está em não ser apenas um estudante iniciante em TI — conheço processos reais de empresa, operação, logística, faturamento, estoque e ERP. Essa ponte é o que me posiciona para vagas em PCP, Automação Industrial, TI, sistemas e ERP.
+> 🎯 Meu diferencial está em estudar e compreender o processo industrial de ponta a ponta. Reúno experiência prática nas áreas de operação, logística, estoque, faturamento, controladoria, comercial e ERP — uma visão integrada que o Planejamento (PCP) fortalece e que aplico na Automação Industrial e na TI para conectar chão de fábrica, processos e gestão.
 
 ---
 
