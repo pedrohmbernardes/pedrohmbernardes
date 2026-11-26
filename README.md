@@ -4,6 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0013cc,100:00e5ff&height=280&section=header&text=Pedro%20Henrique%20de%20Moura%20Bernardes&fontSize=38&fontAlignY=38&fontColor=f0f9ff&desc=PCP%20%7C%20Automa%C3%A7%C3%A3o%20Industrial%20%7C%20An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas&descAlignY=58&descSize=16&descColor=bae6fd" alt="header" />
 
 </div>
+
 ---
 
 ## 👋 Olá, eu sou o Pedro!
@@ -206,7 +207,7 @@ Busco oportunidades em Planejamento e Controle da Produção (PCP), Automação 
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a5f,100:0f172a&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a5f,100:0f172a&height=100&section=footer)" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a5f,100:0f172a&height=150&section=footer" alt="footer" />
 
 <sub>⭐ Feito com dedicação, muito estudo e aprendizado contínuo</sub>
 
